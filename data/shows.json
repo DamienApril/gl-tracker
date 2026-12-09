@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:55+00:00",
+ "updated": "2026-12-09T21:17+00:00",
  "shows": {
   "801182": {
    "id": "801182",
@@ -456,16 +456,16 @@
    "id": "781278",
    "slug": "781278-built-in-love",
    "title": "Built in Love",
-   "meta": "Thai Drama -\n2026, 10 episodes",
+   "meta": "Thai Drama -\n2026, 9 episodes",
    "poster": "https://i.mydramalist.com/3vyRrR_4s.jpg?v=1",
    "firstSeen": "2026-11-11",
    "native": "#ก่อร่างสร้างเลิฟ",
    "country": "Thailand",
    "type": "Drama",
-   "episodes": 10,
+   "episodes": 9,
    "start": "2026-10-21",
-   "end": "2026-12-23",
-   "airText": "Oct 21, 2026 - Dec 23, 2026",
+   "end": "2026-12-09",
+   "airText": "Oct 21, 2026 - Dec  9, 2026",
    "airDays": [
     "Wednesday"
    ],
@@ -516,12 +516,7 @@
     },
     {
      "n": 9,
-     "date": "2026-12-16",
-     "est": false
-    },
-    {
-     "n": 10,
-     "date": "2026-12-23",
+     "date": "2026-12-09",
      "est": false
     }
    ],
@@ -757,17 +752,17 @@
   "779158": {
    "id": "779158",
    "slug": "779158-buy-my-boss",
-   "title": "Buy My Boss",
-   "meta": "Thai Drama -\n2026, 8 episodes",
+   "title": "Buy My Boss On Air Cut",
+   "meta": "Thai Drama -\n2026, 1 episodes",
    "poster": "https://i.mydramalist.com/m0ORA0_4s.jpg?v=1",
    "firstSeen": "2026-11-11",
    "native": "จ้างรักเจ้านาย",
    "country": "Thailand",
    "type": "Drama",
-   "episodes": 8,
+   "episodes": 1,
    "start": "2026-12-02",
    "end": null,
-   "airText": "Dec  2, 2026 - ?",
+   "airText": "Dec  2, 2026",
    "airDays": [
     "Wednesday"
    ],
@@ -779,41 +774,6 @@
     {
      "n": 1,
      "date": "2026-12-02",
-     "est": false
-    },
-    {
-     "n": 2,
-     "date": "2026-12-09",
-     "est": false
-    },
-    {
-     "n": 3,
-     "date": "2026-12-16",
-     "est": false
-    },
-    {
-     "n": 4,
-     "date": "2026-12-23",
-     "est": false
-    },
-    {
-     "n": 5,
-     "date": "2026-12-30",
-     "est": false
-    },
-    {
-     "n": 6,
-     "date": "2027-01-06",
-     "est": false
-    },
-    {
-     "n": 7,
-     "date": "2027-01-13",
-     "est": false
-    },
-    {
-     "n": 8,
-     "date": "2027-01-20",
      "est": false
     }
    ],
@@ -16225,7 +16185,7 @@
     "Wednesday"
    ],
    "network": null,
-   "score": "8.0",
+   "score": "8.1",
    "synopsis": "Skilled garment factory owner Manfan is left bankrupt and penniless after a copyright lawsuit with hidden ties to Iris, the ex she once trusted most. Heartbroken, she locks her heart away, until she meets Araya, a gentle sex worker who heals her wounds and makes her fall in love again. \n\n(Source: iQIYI)\n\n~~ Adapted from the web novel \"Buy My Boss\" (Buy My Boss ฉันซื้อเจ้านายกิน) by FoxyFox. Edit Translation English Español Português (Brasil) 한국어",
    "watch": [
     {
@@ -16518,6 +16478,7 @@
   "781278:6",
   "781278:7",
   "781278:8",
+  "781278:9",
   "781432:1",
   "781432:2",
   "781432:3",

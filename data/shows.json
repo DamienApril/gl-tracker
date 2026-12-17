@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:18+00:00",
+ "updated": "2026-12-17T06:12+00:00",
  "shows": {
   "801182": {
    "id": "801182",
@@ -16289,6 +16289,50 @@
     }
    ],
    "fetched": "2026-12-10"
+  },
+  "853192": {
+   "id": "853192",
+   "slug": "853192-land-for-love",
+   "title": "Land for Love",
+   "meta": "Thai Drama -\n2026, 4 episodes",
+   "poster": "https://i.mydramalist.com/gOlVQo_4s.jpg?v=1",
+   "gl": true,
+   "firstSeen": "2026-12-17",
+   "native": "รักนี้....ขายด่วน",
+   "country": "Thailand",
+   "type": "Drama",
+   "episodes": 4,
+   "start": "2026-12-07",
+   "end": null,
+   "airText": "Dec  7, 2026 - ?",
+   "airDays": [],
+   "network": null,
+   "score": "N/A",
+   "synopsis": "Edit Translation English Español Português (Brasil) 한국어",
+   "watch": [],
+   "eps": [
+    {
+     "n": 1,
+     "date": null,
+     "est": false
+    },
+    {
+     "n": 2,
+     "date": null,
+     "est": false
+    },
+    {
+     "n": 3,
+     "date": null,
+     "est": false
+    },
+    {
+     "n": 4,
+     "date": null,
+     "est": false
+    }
+   ],
+   "fetched": "2026-12-17"
   }
  },
  "notified": [

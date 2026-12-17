@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:22+00:00",
+ "updated": "2026-12-17T19:48+00:00",
  "shows": {
   "801182": {
    "id": "801182",
@@ -1288,23 +1288,23 @@
    "id": "814340",
    "slug": "814340-shock-me-girls-season-2",
    "title": "Shock Me Girls Season 2",
-   "meta": "Thai Drama -\n2026, 10 episodes",
+   "meta": "Thai Drama -\n2026, 24 episodes",
    "poster": "https://i.mydramalist.com/JjjArd_4s.jpg?v=1",
    "firstSeen": "2026-11-11",
    "native": "รักช็อตใจ ยัยช็อตฟีล 2",
    "country": "Thailand",
    "type": "Drama",
-   "episodes": 10,
+   "episodes": 24,
    "start": "2026-11-28",
-   "end": null,
-   "airText": "Nov 28, 2026 - ?",
+   "end": "2027-01-23",
+   "airText": "Nov 28, 2026 - Jan 23, 2027",
    "airDays": [
     "Friday",
     "Saturday",
     "Sunday"
    ],
    "network": null,
-   "score": "7.9",
+   "score": "8.3",
    "synopsis": "Edit Translation English Español Português (Brasil) 한국어",
    "watch": [],
    "eps": [
@@ -1356,6 +1356,76 @@
     {
      "n": 10,
      "date": "2026-12-19",
+     "est": false
+    },
+    {
+     "n": 11,
+     "date": "2026-12-20",
+     "est": false
+    },
+    {
+     "n": 12,
+     "date": "2026-12-25",
+     "est": false
+    },
+    {
+     "n": 13,
+     "date": "2026-12-26",
+     "est": false
+    },
+    {
+     "n": 14,
+     "date": "2026-12-27",
+     "est": false
+    },
+    {
+     "n": 15,
+     "date": "2027-01-01",
+     "est": false
+    },
+    {
+     "n": 16,
+     "date": "2027-01-02",
+     "est": false
+    },
+    {
+     "n": 17,
+     "date": "2027-01-03",
+     "est": false
+    },
+    {
+     "n": 18,
+     "date": "2027-01-08",
+     "est": false
+    },
+    {
+     "n": 19,
+     "date": "2027-01-09",
+     "est": false
+    },
+    {
+     "n": 20,
+     "date": "2027-01-10",
+     "est": false
+    },
+    {
+     "n": 21,
+     "date": "2027-01-15",
+     "est": false
+    },
+    {
+     "n": 22,
+     "date": "2027-01-16",
+     "est": false
+    },
+    {
+     "n": 23,
+     "date": "2027-01-17",
+     "est": false
+    },
+    {
+     "n": 24,
+     "date": "2027-01-23",
      "est": false
     }
    ],

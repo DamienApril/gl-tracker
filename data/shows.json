@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:27+00:00",
+ "updated": "2026-12-19T19:11+00:00",
  "shows": {
   "801182": {
    "id": "801182",
@@ -316,8 +316,8 @@
    "type": "Drama",
    "episodes": 8,
    "start": "2026-10-29",
-   "end": null,
-   "airText": "Oct 29, 2026 - ?",
+   "end": "2026-12-17",
+   "airText": "Oct 29, 2026 - Dec 17, 2026",
    "airDays": [
     "Thursday"
    ],
@@ -338,32 +338,32 @@
     },
     {
      "n": 3,
-     "date": "2026-11-05",
+     "date": "2026-11-11",
      "est": false
     },
     {
      "n": 4,
-     "date": "2026-11-12",
-     "est": false
-    },
-    {
-     "n": 5,
      "date": "2026-11-19",
      "est": false
     },
     {
-     "n": 6,
+     "n": 5,
      "date": "2026-11-26",
      "est": false
     },
     {
-     "n": 7,
+     "n": 6,
      "date": "2026-12-03",
      "est": false
     },
     {
-     "n": 8,
+     "n": 7,
      "date": "2026-12-10",
+     "est": false
+    },
+    {
+     "n": 8,
+     "date": "2026-12-17",
      "est": false
     }
    ],
@@ -16460,6 +16460,42 @@
     {
      "n": 7,
      "date": "2027-02-07",
+     "est": false
+    }
+   ],
+   "fetched": "2026-12-19"
+  },
+  "853236": {
+   "id": "853236",
+   "slug": "853236-cosplay-monster",
+   "title": "Cosplay Monster",
+   "meta": "Japanese Drama -\n2026, 2 episodes",
+   "poster": "https://i.mydramalist.com/DyvPKN_4s.jpg?v=1",
+   "gl": true,
+   "firstSeen": "2026-12-19",
+   "native": "コスプレモンスター",
+   "country": "Japan",
+   "type": "Drama",
+   "episodes": 2,
+   "start": "2026-12-11",
+   "end": "2026-12-18",
+   "airText": "Dec 11, 2026 - Dec 18, 2026",
+   "airDays": [
+    "Friday"
+   ],
+   "network": null,
+   "score": "N/A",
+   "synopsis": "Onuki Heidi is a fashion college student who spends her weekends cosplaying, making her own costumes, and sharing photographs on social media. With a growing online following and a Fantia page beginning to generate income, she also develops an interest in photography through her boyfriend, an aspiring photographer.\n\nOne day, Heidi receives a message from Yashiro Riri, an inexperienced cosplayer who proposes a collaborative photoshoot. Initially wary due to past experiences with other cosplayers, Heidi is pleasantly surprised by Riri's sincerity and eagerness to learn. In exchange for lessons i",
+   "watch": [],
+   "eps": [
+    {
+     "n": 1,
+     "date": "2026-12-11",
+     "est": false
+    },
+    {
+     "n": 2,
+     "date": "2026-12-18",
      "est": false
     }
    ],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:25+00:00",
+ "updated": "2026-12-19T12:27+00:00",
  "shows": {
   "801182": {
    "id": "801182",
@@ -16399,6 +16399,67 @@
     {
      "n": 4,
      "date": null,
+     "est": false
+    }
+   ],
+   "fetched": "2026-12-19"
+  },
+  "803236": {
+   "id": "803236",
+   "slug": "803236-dangerous-queen-special",
+   "title": "Dangerous Queen Special Edition",
+   "meta": "Thai Drama -\n2026, 7 episodes",
+   "poster": "https://i.mydramalist.com/LwlN3x_4s.jpg?v=1",
+   "gl": true,
+   "firstSeen": "2026-12-19",
+   "native": "คนโปรดของควีน Special Edition",
+   "country": "Thailand",
+   "type": "Drama",
+   "episodes": 7,
+   "start": "2026-12-27",
+   "end": "2027-02-07",
+   "airText": "Dec 27, 2026 - Feb  7, 2027",
+   "airDays": [
+    "Sunday"
+   ],
+   "network": null,
+   "score": "N/A",
+   "synopsis": "Love blossoms over time. Nobody is ever the same as they were the day before. Kirapat and Bonita's love has been and is still being tested. Will Queen’s favorite continue to be the same person?\n\n(Source: Meb)\n\n~~ Adapted from the novel \"Dangerous Queen Special\" (คนโปรดของควีน เล่มพิเศษ) by Khun Phuying (คุณผู้หญิง). Edit Translation English Español Português (Brasil) 한국어",
+   "watch": [],
+   "eps": [
+    {
+     "n": 1,
+     "date": "2026-12-27",
+     "est": false
+    },
+    {
+     "n": 2,
+     "date": "2027-01-03",
+     "est": false
+    },
+    {
+     "n": 3,
+     "date": "2027-01-10",
+     "est": false
+    },
+    {
+     "n": 4,
+     "date": "2027-01-17",
+     "est": false
+    },
+    {
+     "n": 5,
+     "date": "2027-01-24",
+     "est": false
+    },
+    {
+     "n": 6,
+     "date": "2027-01-31",
+     "est": false
+    },
+    {
+     "n": 7,
+     "date": "2027-02-07",
      "est": false
     }
    ],

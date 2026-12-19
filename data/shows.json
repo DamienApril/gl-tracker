@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:11+00:00",
+ "updated": "2026-12-19T23:56+00:00",
  "shows": {
   "801182": {
    "id": "801182",
@@ -16496,6 +16496,78 @@
     {
      "n": 2,
      "date": "2026-12-18",
+     "est": false
+    }
+   ],
+   "fetched": "2026-12-19"
+  },
+  "853238": {
+   "id": "853238",
+   "slug": "853238-the-merge",
+   "title": "The Merge",
+   "meta": "Japanese Drama -\n2026, 2 episodes",
+   "poster": "https://i.mydramalist.com/8Q5rZQ_4s.jpg?v=1",
+   "gl": true,
+   "firstSeen": "2026-12-19",
+   "native": "混ざる。",
+   "country": "Japan",
+   "type": "Drama",
+   "episodes": 2,
+   "start": "2026-11-20",
+   "end": "2026-11-27",
+   "airText": "Nov 20, 2026 - Nov 27, 2026",
+   "airDays": [
+    "Friday"
+   ],
+   "network": null,
+   "score": "N/A",
+   "synopsis": "I want to be close because I love her. I can be close because it's acting.\n\nDetermined to shut down the drama club over troubling rumors, student council president Takanashi Ryo joins it herself. She plans to observe rehearsals and recommend its closure to the principal if she finds any rule violations. But when she is cast in a romantic play, Takanashi finds herself unsettled by the unexpected closeness.\n\nWhat lies ahead for their love—and the place where they belong?\n\n(Source: gossipsugar.jp/en) Edit Translation English Español Português (Brasil) 한국어",
+   "watch": [],
+   "eps": [
+    {
+     "n": 1,
+     "date": "2026-11-20",
+     "est": false
+    },
+    {
+     "n": 2,
+     "date": "2026-11-27",
+     "est": false
+    }
+   ],
+   "fetched": "2026-12-19"
+  },
+  "853240": {
+   "id": "853240",
+   "slug": "853240-the-mermaid-s-house",
+   "title": "The Mermaid's House",
+   "meta": "Japanese Drama -\n2026, 2 episodes",
+   "poster": "https://i.mydramalist.com/m0oWnb_4s.jpg?v=1",
+   "gl": true,
+   "firstSeen": "2026-12-19",
+   "native": "人魚の家",
+   "country": "Japan",
+   "type": "Drama",
+   "episodes": 2,
+   "start": "2026-10-23",
+   "end": "2026-10-30",
+   "airText": "Oct 23, 2026 - Oct 30, 2026",
+   "airDays": [
+    "Friday"
+   ],
+   "network": null,
+   "score": "N/A",
+   "synopsis": "A love triangle between girls and a mystery woven around a mermaid legend.\n\nSummer of senior year. Asahi, unsure of her future, returns to her seaside hometown for the first time in seven years. Waiting for her are her best friend Chihiro and another childhood friend, Mio. She remembers Chihiro — but somehow, not Mio. She spends the last three days of summer at Mio's house. Three girls, three feelings that pass each other by — and the ending that waits beyond them.\n\nA mermaid-legend mystery and a love story between girls.\n\n(Source: gossipsugar.jp/en) Edit Translation English Español Português ",
+   "watch": [],
+   "eps": [
+    {
+     "n": 1,
+     "date": "2026-10-23",
+     "est": false
+    },
+    {
+     "n": 2,
+     "date": "2026-10-30",
      "est": false
     }
    ],

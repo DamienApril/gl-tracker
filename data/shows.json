@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:15+00:00",
+ "updated": "2026-12-26T17:45+00:00",
  "shows": {
   "801182": {
    "id": "801182",
@@ -16633,14 +16633,14 @@
    "id": "853324",
    "slug": "853324-off-air-secrets",
    "title": "Off-Air Secrets",
-   "meta": "Chinese Drama -\n2027",
+   "meta": "Chinese Drama -\n2027, 8 episodes",
    "poster": "https://i.mydramalist.com/L2EqyD_4s.jpg?v=1",
    "gl": true,
    "firstSeen": "2026-12-22",
    "native": "不能播的秘密",
    "country": "China",
    "type": "Drama",
-   "episodes": 0,
+   "episodes": 8,
    "start": "2027-01-02",
    "end": null,
    "airText": "Jan  2, 2027 - ?",
@@ -16649,12 +16649,47 @@
    ],
    "network": "Viu",
    "score": "N/A",
-   "synopsis": "Edit Translation English Español Português (Brasil) 한국어",
+   "synopsis": "Investigative journalist Xia Mi and acclaimed news anchor Yi Lan compete for a single anchor position, clashing over their different approaches to journalism. As their rivalry gradually turns into a partnership, unexpected feelings complicate their professional ambitions.\n\n(Source: TMDb) Edit Translation English Español Português (Brasil) 한국어",
    "watch": [],
    "eps": [
     {
      "n": 1,
      "date": "2027-01-02",
+     "est": true
+    },
+    {
+     "n": 2,
+     "date": "2027-01-09",
+     "est": true
+    },
+    {
+     "n": 3,
+     "date": "2027-01-16",
+     "est": true
+    },
+    {
+     "n": 4,
+     "date": "2027-01-23",
+     "est": true
+    },
+    {
+     "n": 5,
+     "date": "2027-01-30",
+     "est": true
+    },
+    {
+     "n": 6,
+     "date": "2027-02-06",
+     "est": true
+    },
+    {
+     "n": 7,
+     "date": "2027-02-13",
+     "est": true
+    },
+    {
+     "n": 8,
+     "date": "2027-02-20",
      "est": true
     }
    ],

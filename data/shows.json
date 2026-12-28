@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:48+00:00",
+ "updated": "2026-12-28T22:39+00:00",
  "shows": {
   "801182": {
    "id": "801182",
@@ -14196,8 +14196,8 @@
    "type": "Drama",
    "episodes": 6,
    "start": "2026-11-09",
-   "end": null,
-   "airText": "Nov  9, 2026 - ?",
+   "end": "2026-12-23",
+   "airText": "Nov  9, 2026 - Dec 23, 2026",
    "airDays": [
     "Monday"
    ],
@@ -16423,7 +16423,7 @@
     "Sunday"
    ],
    "network": null,
-   "score": "7.7",
+   "score": "7.6",
    "synopsis": "Love blossoms over time. Nobody is ever the same as they were the day before. Kirapat and Bonita's love has been and is still being tested. Will Queen’s favorite continue to be the same person?\n\n(Source: Meb)\n\n~~ Adapted from the novel \"Dangerous Queen Special\" (คนโปรดของควีน เล่มพิเศษ) by Khun Phuying (คุณผู้หญิง). Edit Translation English Español Português (Brasil) 한국어",
    "watch": [],
    "eps": [
@@ -16642,8 +16642,8 @@
    "type": "Drama",
    "episodes": 8,
    "start": "2027-01-02",
-   "end": null,
-   "airText": "Jan  2, 2027 - ?",
+   "end": "2027-02-20",
+   "airText": "Jan  2, 2027 - Feb 20, 2027",
    "airDays": [
     "Saturday"
    ],
@@ -16655,42 +16655,42 @@
     {
      "n": 1,
      "date": "2027-01-02",
-     "est": true
+     "est": false
     },
     {
      "n": 2,
      "date": "2027-01-09",
-     "est": true
+     "est": false
     },
     {
      "n": 3,
      "date": "2027-01-16",
-     "est": true
+     "est": false
     },
     {
      "n": 4,
      "date": "2027-01-23",
-     "est": true
+     "est": false
     },
     {
      "n": 5,
      "date": "2027-01-30",
-     "est": true
+     "est": false
     },
     {
      "n": 6,
-     "date": "2027-02-06",
-     "est": true
+     "date": "2027-02-07",
+     "est": false
     },
     {
      "n": 7,
      "date": "2027-02-13",
-     "est": true
+     "est": false
     },
     {
      "n": 8,
      "date": "2027-02-20",
-     "est": true
+     "est": false
     }
    ],
    "fetched": "2026-12-28"
@@ -16799,6 +16799,35 @@
    "score": "N/A",
    "synopsis": "Alona Aguas, a writer in her early 30’s, is invited to a party by her friend Jackie. In that party, she meets Kat de Joya, a married businesswoman, who claims they dated once which Alona could not remember. Kat, reeling from her second breakup with her husband, falls for Alona (again). Alona, believing their connection is destined to be based on signs, gives a love affair with Kat a try.\n\n(Source: Star SineMax YouTube) Edit Translation English Español Português (Brasil) 한국어",
    "watch": [],
+   "fetched": "2026-12-28"
+  },
+  "853460": {
+   "id": "853460",
+   "slug": "853460-my-annoying-sunshine",
+   "title": "My Annoying Sunshine",
+   "meta": "Thai Drama -\n2027",
+   "poster": "https://i.mydramalist.com/DyvBj5_4s.jpg?v=1",
+   "gl": true,
+   "firstSeen": "2026-12-28",
+   "native": "My Annoying Sunshine",
+   "country": "Thailand",
+   "type": "Drama",
+   "episodes": 0,
+   "start": null,
+   "end": null,
+   "airText": "2027 - ?",
+   "airDays": [],
+   "network": null,
+   "score": "N/A",
+   "synopsis": "~~ Co-production with India. Edit Translation English Español Português (Brasil) 한국어",
+   "watch": [],
+   "eps": [
+    {
+     "n": 1,
+     "date": null,
+     "est": false
+    }
+   ],
    "fetched": "2026-12-28"
   }
  },

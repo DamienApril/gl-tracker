@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:19+00:00",
+ "updated": "2026-12-28T11:48+00:00",
  "shows": {
   "801182": {
    "id": "801182",
@@ -19,7 +19,7 @@
     "Sunday"
    ],
    "network": null,
-   "score": "7.0",
+   "score": "6.9",
    "synopsis": "Whisky Pijika has been through three marriages, only to be betrayed by her partners time and again. These painful experiences turn her into a jealous woman who struggles to trust in love. Everything changes when she meets Pim Pimphisut a kind-hearted yet strong-willed businesswoman. They fall in love and decide to marry and register their marriage. \n\nHowever, they are threatened by Khemkaew, Whisky’s former best friend, whose jealousy drives her to plot to steal Pim away. Haunted by her past, Whisky becomes increasingly suspicious and possessive, allowing misunderstandings to escalate into bit",
    "watch": [
     {
@@ -470,7 +470,7 @@
     "Wednesday"
    ],
    "network": "GMM 25",
-   "score": "7.8",
+   "score": "7.9",
    "synopsis": "Soul is a skilled architect. Xinxin is a successful Feng Shui master. When these two women with polar opposite personalities are hired to build a house together for its homeowners, a battle between them ensues. But will there be space for love to bloom?\n\n(Source: Thai = Lily-House.com || Translation/Edit = MyDramaList)\n\n~~ Adapted from the novel \"Built in Love\" (BUILT IN LOVE #ก่อร่างสร้างเลิฟ) by Salmon (แซลม่อน). Edit Translation English Русский Deutsch Français",
    "watch": [],
    "eps": [
@@ -16777,6 +16777,28 @@
      "est": false
     }
    ],
+   "fetched": "2026-12-28"
+  },
+  "853444": {
+   "id": "853444",
+   "slug": "853444-the-sign",
+   "title": "The Sign",
+   "meta": "Filipino Movie -\n2026",
+   "poster": "https://i.mydramalist.com/YAEDjd_4s.jpg?v=1",
+   "gl": true,
+   "firstSeen": "2026-12-28",
+   "native": "The Sign",
+   "country": "Philippines",
+   "type": "Movie",
+   "episodes": null,
+   "start": "2026-08-21",
+   "end": null,
+   "airText": "Aug 21, 2026",
+   "airDays": [],
+   "network": null,
+   "score": "N/A",
+   "synopsis": "Alona Aguas, a writer in her early 30’s, is invited to a party by her friend Jackie. In that party, she meets Kat de Joya, a married businesswoman, who claims they dated once which Alona could not remember. Kat, reeling from her second breakup with her husband, falls for Alona (again). Alona, believing their connection is destined to be based on signs, gives a love affair with Kat a try.\n\n(Source: Star SineMax YouTube) Edit Translation English Español Português (Brasil) 한국어",
+   "watch": [],
    "fetched": "2026-12-28"
   }
  },

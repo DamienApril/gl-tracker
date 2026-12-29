@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:21+00:00",
+ "updated": "2026-12-29T17:24+00:00",
  "shows": {
   "801182": {
    "id": "801182",
@@ -19,7 +19,7 @@
     "Sunday"
    ],
    "network": null,
-   "score": "6.9",
+   "score": "6.8",
    "synopsis": "Whisky Pijika has been through three marriages, only to be betrayed by her partners time and again. These painful experiences turn her into a jealous woman who struggles to trust in love. Everything changes when she meets Pim Pimphisut a kind-hearted yet strong-willed businesswoman. They fall in love and decide to marry and register their marriage. \n\nHowever, they are threatened by Khemkaew, Whisky’s former best friend, whose jealousy drives her to plot to steal Pim away. Haunted by her past, Whisky becomes increasingly suspicious and possessive, allowing misunderstandings to escalate into bit",
    "watch": [
     {
@@ -16879,6 +16879,82 @@
    "score": "N/A",
    "synopsis": "Edit Translation English Español Português (Brasil) 한국어",
    "watch": [],
+   "fetched": "2026-12-29"
+  },
+  "802884": {
+   "id": "802884",
+   "slug": "802884-love-s-echoes",
+   "title": "Love's Echoes",
+   "meta": "Thai Drama -\n2027, 10 episodes",
+   "poster": "https://i.mydramalist.com/ArJVDv_4s.jpg?v=1",
+   "gl": true,
+   "firstSeen": "2026-12-29",
+   "native": "รักกังวานในใจ",
+   "country": "Thailand",
+   "type": "Drama",
+   "episodes": 10,
+   "start": "2027-01-16",
+   "end": null,
+   "airText": "Jan 16, 2027 - ?",
+   "airDays": [
+    "Saturday"
+   ],
+   "network": "GMM 25",
+   "score": "N/A",
+   "synopsis": "When she accepts a role in the film adaptation of the novel \"Love's Echoes,\" fate reunites famous artist Clara Lin with the pseudonymized author New, her once-best friend, first love, and the person who promised they'd chase their dreams together before disappearing from her life without a word ten years previously. \n\nFrom someone whom Clara can't even bear to look at, New unexpectedly becomes the person who has to teach her sign language, communication, and to get to know someone else's feelings without using sound. The closer they have to be, the more the anger that's built up over ten years",
+   "watch": [],
+   "eps": [
+    {
+     "n": 1,
+     "date": "2027-01-16",
+     "est": false
+    },
+    {
+     "n": 2,
+     "date": "2027-01-23",
+     "est": false
+    },
+    {
+     "n": 3,
+     "date": "2027-01-30",
+     "est": false
+    },
+    {
+     "n": 4,
+     "date": "2027-02-06",
+     "est": false
+    },
+    {
+     "n": 5,
+     "date": "2027-02-13",
+     "est": false
+    },
+    {
+     "n": 6,
+     "date": "2027-02-20",
+     "est": false
+    },
+    {
+     "n": 7,
+     "date": "2027-02-27",
+     "est": false
+    },
+    {
+     "n": 8,
+     "date": "2027-03-06",
+     "est": false
+    },
+    {
+     "n": 9,
+     "date": "2027-03-13",
+     "est": false
+    },
+    {
+     "n": 10,
+     "date": "2027-03-20",
+     "est": false
+    }
+   ],
    "fetched": "2026-12-29"
   }
  },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:45+00:00",
+ "updated": "2026-12-30T17:08+00:00",
  "shows": {
   "801182": {
    "id": "801182",
@@ -16952,6 +16952,43 @@
     {
      "n": 10,
      "date": "2027-03-20",
+     "est": false
+    }
+   ],
+   "fetched": "2026-12-30"
+  },
+  "853498": {
+   "id": "853498",
+   "slug": "853498-built-in-love-special-ep",
+   "title": "Built in Love Special Ep",
+   "meta": "Thai Drama -\n2026, 1 episodes",
+   "poster": "https://i.mydramalist.com/lBWorN_4s.jpg?v=1",
+   "gl": true,
+   "firstSeen": "2026-12-30",
+   "native": "ก่อร่างสร้างเลิฟ Special EP",
+   "country": "Thailand",
+   "type": "Drama",
+   "episodes": 1,
+   "start": "2026-12-23",
+   "end": null,
+   "airText": "Dec 23, 2026",
+   "airDays": [
+    "Wednesday"
+   ],
+   "network": null,
+   "score": "N/A",
+   "synopsis": "Edit Translation English Español Português (Brasil) 한국어",
+   "watch": [
+    {
+     "name": "WeTV",
+     "url": "https://wetv.vip/en/play/z506bchzh793iok/q4103j6smlo-Special_EP%3A_Built_in_Love",
+     "kind": "Subscription (sub)"
+    }
+   ],
+   "eps": [
+    {
+     "n": 1,
+     "date": "2026-12-23",
      "est": false
     }
    ],

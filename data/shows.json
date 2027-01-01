@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:10+00:00",
+ "updated": "2027-01-01T17:35+00:00",
  "shows": {
   "801182": {
    "id": "801182",
@@ -784,7 +784,7 @@
    "id": "779794",
    "slug": "779794-remain",
    "title": "Remain",
-   "meta": "Thai Drama -\n2026, 10 episodes",
+   "meta": "Thai Drama -\nTBA, 10 episodes",
    "poster": "https://i.mydramalist.com/yWXkNk_4s.jpg?v=1",
    "firstSeen": "2026-11-11",
    "native": "สิ่งที่เหลืออยู่",
@@ -793,7 +793,7 @@
    "episodes": 10,
    "start": null,
    "end": null,
-   "airText": "2026 - ?",
+   "airText": null,
    "airDays": [],
    "network": null,
    "score": "N/A",
@@ -887,7 +887,7 @@
    "id": "794410",
    "slug": "794410-the-hidden-blood",
    "title": "The Hidden Blood",
-   "meta": "Thai Drama -\n2026, 8 episodes",
+   "meta": "Thai Drama -\nTBA, 8 episodes",
    "poster": "https://i.mydramalist.com/nO88Vx_4s.jpg?v=1",
    "firstSeen": "2026-11-11",
    "native": "เลือดห้ามรัก",
@@ -896,7 +896,7 @@
    "episodes": 8,
    "start": null,
    "end": null,
-   "airText": "2026 - ?",
+   "airText": null,
    "airDays": [],
    "network": null,
    "score": "N/A",
